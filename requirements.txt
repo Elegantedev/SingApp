@@ -1,0 +1,10 @@
+setuptools
+PyQt6>=6.6
+pyqtgraph>=0.13
+torch>=2.1
+demucs>=4.0
+torchcrepe
+sounddevice
+soundfile
+numpy
+scipy
